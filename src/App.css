@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+    --font-titre: "Poppins", sans-serif;
+}
+
+@layer base {
+
+    h1, h2, h3, h4 {
+        font-family: var(--font-titre);
+    }
+
+    h1 {
+        font-size: 3rem;
+        font-weight: 800;
+    }
+
+    h2 {
+        font-size: 2rem;
+        font-weight: 700;
+    }
+
+    h3 {
+        font-size: 1.125rem;
+        font-weight: 600;
+    }
+
+    h4 {
+        font-size: 1rem;
+        font-weight: 500;
+    }
+
+    a {
+        text-decoration: none;
+    }
+}
